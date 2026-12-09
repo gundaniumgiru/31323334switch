@@ -509,7 +509,7 @@ body.egg-done::before{content:"";position:fixed;inset:0;z-index:-1;pointer-event
 #bedge .be-ic{font-size:1.15rem;line-height:1}
 #bedge::after{content:"";position:absolute;inset:-4px -6px -4px 0;border-radius:0 99px 99px 0;box-shadow:0 0 18px 3px rgba(255,170,60,.85);opacity:.25;animation:bmp 3.4s ease-in-out infinite;pointer-events:none}
 @keyframes bmp{0%,100%{opacity:.15}50%{opacity:.8}}
-body:has(#rz.on) #bedge,body:has(#veil.on) #bedge,body.bd-open #bedge,body.bc-open #bedge{display:none}
+body:has(#rz.on) #bedge,body.bd-open #bedge,body.bc-open #bedge{display:none}
 .btoast{position:fixed;top:calc(84px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:1500;display:flex;align-items:center;gap:10px;max-width:92vw;width:max-content;
   padding:9px 12px 9px 10px;border:2px solid #f0b84a;border-radius:16px;background:#1b0e0a;color:#fff3d6;text-align:left;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.4);animation:btin .5s ease-out}
 @keyframes btin{from{opacity:0;transform:translate(-50%,-10px)}to{opacity:1;transform:translateX(-50%)}}
@@ -635,7 +635,8 @@ body:has(.task-guide-float) .site-credit{padding-bottom:calc(124px + env(safe-ar
 body.egg-done.bd-done::before,body.egg-done.bd-gold::before,body.egg-done.bd-plat::before{display:none}
 
 /* Penuntas Misi: lautan bintang */
-body.bd-done{background:linear-gradient(180deg,#04061a 0%,#0a1240 55%,#1b1650 100%)!important;background-color:#070a2a!important}
+body.bd-done{background:#070a2a!important}
+body.bd-done #bgfx{background:linear-gradient(180deg,#04061a 0%,#0a1240 55%,#1b1650 100%)}
 body.bd-done #bgfx .nb,body.bd-done #bgfx .st,body.bd-gold #bgfx .nb,body.bd-gold #bgfx .st{display:block}
 #bgfx .nb{background:radial-gradient(ellipse 70% 40% at 20% 20%,rgba(120,80,220,.28),transparent 70%),radial-gradient(ellipse 60% 40% at 85% 55%,rgba(40,150,200,.22),transparent 70%),radial-gradient(ellipse 80% 35% at 40% 100%,rgba(200,80,160,.18),transparent 70%)}
 #bgfx .st{background-repeat:repeat;animation:tw 4s ease-in-out infinite}
@@ -645,7 +646,8 @@ body.bd-done #bgfx .nb,body.bd-done #bgfx .st,body.bd-gold #bgfx .nb,body.bd-gol
 @keyframes tw{0%,100%{opacity:.35}50%{opacity:1}}
 
 /* Golden: cahaya menerangi kegelapan */
-body.bd-gold{background:linear-gradient(180deg,#06040a 0%,#0e0a1c 55%,#17100c 100%)!important;background-color:#08050c!important}
+body.bd-gold{background:#08050c!important}
+body.bd-gold #bgfx{background:linear-gradient(180deg,#06040a 0%,#0e0a1c 55%,#17100c 100%)}
 body.bd-gold #bgfx .beam{display:block}
 #bgfx .beam{inset:-5% -20% 20% -20%;background:radial-gradient(ellipse 55% 42% at 50% 0%,rgba(255,226,140,.75),rgba(255,176,60,.28) 45%,transparent 75%),conic-gradient(from 158deg at 50% -4%,transparent 0 3deg,rgba(255,222,140,.34) 7deg,transparent 12deg,transparent 15deg,rgba(255,222,140,.22) 19deg,transparent 24deg,transparent 27deg,rgba(255,222,140,.3) 31deg,transparent 37deg,transparent 40deg,rgba(255,222,140,.2) 44deg,transparent 50deg,transparent 360deg);-webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.7) 45%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.7) 45%,transparent 100%);transform-origin:50% 0;animation:beamp 5s ease-in-out infinite}
 #bgfx .b2{inset:-5% -10% 40% -10%;background:radial-gradient(ellipse 40% 30% at 50% 0%,rgba(255,244,200,.8),transparent 70%);mix-blend-mode:screen;animation:beamp2 3.4s ease-in-out infinite;-webkit-mask-image:none;mask-image:none}
@@ -664,9 +666,10 @@ body.bd-gold #bgfx .beam{opacity:1}
 #bgfx .beam{background:radial-gradient(ellipse 60% 48% at 50% 0%,rgba(255,232,150,.95),rgba(255,176,60,.42) 45%,transparent 78%),conic-gradient(from 158deg at 50% -4%,transparent 0 3deg,rgba(255,226,150,.55) 7deg,transparent 12deg,transparent 15deg,rgba(255,226,150,.4) 19deg,transparent 24deg,transparent 27deg,rgba(255,226,150,.5) 31deg,transparent 37deg,transparent 40deg,rgba(255,226,150,.38) 44deg,transparent 50deg,transparent 360deg)}
 
 /* Platinum: langit bintang berpendar + cahaya perak + aurora mutiara; kartu berwarna mutiara */
-body.bd-plat{background:linear-gradient(180deg,#02060d 0%,#071626 55%,#0d1b2c 100%)!important;background-color:#050d18!important;
+body.bd-plat{background:#050d18!important;
   --red:#5f6f88;--red-d:#44536b;--amber:#6b7a92;--amber-l:#ece8f1;--navy:#2b3550;--card:#f6f1f5;
   --pearl:linear-gradient(140deg,#fffdfb 0%,#f3eef6 38%,#e7eff4 70%,#fbf2ee 100%)}
+body.bd-plat #bgfx{background:linear-gradient(180deg,#02060d 0%,#071626 55%,#0d1b2c 100%)}
 body.bd-plat #bgfx .nb,body.bd-plat #bgfx .st,body.bd-plat #bgfx .beam,body.bd-plat #bgfx .pearl{display:block}
 body.bd-plat #bgfx .nb{background:radial-gradient(ellipse 70% 40% at 20% 25%,rgba(120,170,230,.28),transparent 70%),radial-gradient(ellipse 60% 40% at 85% 60%,rgba(190,150,230,.24),transparent 70%),radial-gradient(ellipse 80% 35% at 40% 100%,rgba(120,220,210,.2),transparent 70%)}
 body.bd-plat #bgfx .s1{background-size:210px 170px}
@@ -713,6 +716,25 @@ body.bd-plat .rib.amber{background:#6b7a92}body.bd-plat .rib.red{background:#5f6
 .thx-hw i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:700 .8rem/1 Poppins,system-ui,sans-serif;font-style:normal;color:#fff;background:linear-gradient(140deg,#8a98ad,#4a5870)}
 .thx-hw b{display:block;color:var(--navy);font-size:.92rem}.thx-hw span{display:block;font-size:.85rem;line-height:1.5;color:var(--ink)}
 .thx-end{font-style:italic;color:var(--navy);border-top:1px solid rgba(95,111,136,.3);padding-top:12px;margin-top:6px!important}
+
+/* ===== Tulisan fade saat banner ditahan: di tengah layar, di atas panduan dan badge ===== */
+#ehint,#ehint.top{top:50%;bottom:auto;z-index:1300;padding:46px 14px;transform:translateY(-50%);
+  background:radial-gradient(ellipse 80% 62% at 50% 50%,rgba(0,0,0,.82) 0%,rgba(0,0,0,.6) 48%,rgba(0,0,0,0) 78%);
+  text-shadow:0 0 14px #000,0 2px 6px #000,0 0 20px rgba(255,80,30,.85)}
+#ehint .eh-d i{text-shadow:0 0 calc(8px + var(--hp,0)*24px) #ff6a2a,0 0 calc(3px + var(--hp,0)*12px) #ff9a50,0 2px 6px #000}
+/* Panduan dan badge ditarik ke kiri setelah banner hancur */
+#bedge,.task-guide-float{transition:transform .75s cubic-bezier(.6,-.3,.75,.3),opacity .6s ease .12s,bottom .28s ease}
+body.egg-away #bedge,body.egg-away .task-guide-float{transform:translateX(-135%)!important;opacity:0!important;pointer-events:none}
+body.egg-away .task-guide-float{transition-delay:.08s,.2s,0s}
+
+/* ===== Latar Zona Terbatas: cahaya menetap (tidak ikut scroll) ===== */
+#rz>.rz-fx,#rz>.rz-amb{position:fixed;inset:0;z-index:0;pointer-events:none}
+#rz>.rz-fx{background:radial-gradient(circle at 50% 36%,#fffdf2 0%,#fff0c8 30%,#ffc978 58%,#b8581f 84%,#07080a 100%)}
+#rz>.rz-amb{background:radial-gradient(ellipse 75% 52% at 50% 36%,rgba(255,150,60,.5),rgba(255,110,40,.18) 55%,transparent 80%);opacity:.3;animation:rzamb 4s ease-in-out infinite}
+@keyframes rzamb{0%,100%{opacity:.2}50%{opacity:.6}}
+#rz .rz-hero{background:none!important}
+#rz>*:not(.rz-fx):not(.rz-amb):not(.rz-top){position:relative;z-index:1}
+@media(prefers-reduced-motion:reduce){#rz>.rz-amb{animation:none}}
 body.thx-open #bedge,body.thx-open .task-guide-float{display:none}
 @media(prefers-reduced-motion:reduce){.thx-card,.thx-box{animation:none}}
 @media(prefers-reduced-motion:reduce){#bgfx *,#bedge::after,.bc-t.glow,.bc-t.glow *{animation:none!important}}
@@ -1548,6 +1570,9 @@ function eLayers(){
   eL.hint=mk('ehint'); eL.hint.setAttribute('aria-hidden','true'); eL.hint.innerHTML='<div class="eh-s">DETIK <b>01</b> / 09</div><div class="eh-d"><u>??</u> / <i>09</i> / 1965</div><div class="eh-c">9 DETIK = BULAN KE-<b>9</b> = <b>SEPTEMBER</b></div>';
   eL.xit=mk('xit','button'); eL.xit.type='button'; eL.xit.textContent='✕ keluar'; eL.xit.addEventListener('click',()=>eggReset());
   eL.rz=mk('rz'); eL.rz.innerHTML=RZ_HTML;
+  { const fx=document.createElement('div'); fx.className='rz-fx'; const am=document.createElement('div'); am.className='rz-amb'; eL.rz.prepend(am); eL.rz.prepend(fx);
+    const upd=()=>{ fx.style.opacity=Math.max(0,Math.min(1,1-eL.rz.scrollTop/(innerHeight*.8))).toFixed(3); };
+    eL.rz.addEventListener('scroll',upd,{passive:true}); upd(); }
   eL.rz.querySelectorAll('.ref').forEach(r=>{ r.innerHTML=r.innerHTML.replace(/\[(\d+)\]/g,'<a href="#" class="cite" data-n="$1">[$1]</a>'); });
   eL.rz.addEventListener('click',e=>{
     if(e.target.closest('[data-x]')){ eExit(); return; }
@@ -1723,6 +1748,7 @@ function eArm(){
   if(eL.hint){ eL.hint.style.transition='opacity .8s ease'; eL.hint.style.opacity='0'; }
   eLift(false); if(eL.dusk&&!E.exiting){ eL.dusk.style.transition='opacity 1.4s ease'; eL.dusk.style.opacity='0'; }
   if(!E_RM&&br.width){ eShatter(br); E.boost=14; eBurst(br.left+br.width/2,br.top+br.height/2,60,1.7); }
+  document.querySelector('.task-guide-float')?.removeAttribute('open'); document.body.classList.add('egg-away');
   eL.veil.style.opacity=1; eL.veil.classList.add('on'); eL.xit.classList.add('on');
   r.msg.classList.add('on'); r.cnt.classList.add('on'); eCnt();
   document.body.style.paddingBottom=Math.round(innerHeight*.6)+'px';
@@ -1766,7 +1792,7 @@ function cntUp(n,fmt){ if(n.dataset.d) return; n.dataset.d=1; const to=+n.datase
 
 function eggReset(){
   clearInterval(E.hg); if(E.io){E.io.disconnect();E.io=null;}
-  E.phase='idle'; E.holding=false; E.p=0; E.cn=0; E.lt=[]; E.taps=0; E.needRel=false; E.sp=[];
+  E.phase='idle'; E.holding=false; E.p=0; E.cn=0; E.lt=[]; E.taps=0; E.needRel=false; E.sp=[]; document.body.classList.remove('egg-away');
   document.body.style.overflow=''; document.body.style.paddingBottom=''; document.documentElement.style.scrollbarGutter=''; E.hx=null;
   document.documentElement.style.setProperty('--g',0);
   if(eL.veil){ eL.veil.style.opacity=0; eL.veil.classList.remove('on'); eL.xit.classList.remove('on'); eL.flash.style.opacity=0; eL.rz.classList.remove('on');
