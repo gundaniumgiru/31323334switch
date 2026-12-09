@@ -281,6 +281,73 @@ body.eshake{animation:bshake .5s}
 .hd .db i{font-style:normal;font-weight:600;color:var(--navy)}
 .mini{font-size:.8rem;line-height:1.5;margin:0 0 8px}
 .mini b{color:var(--navy)}
+
+/* ===== Perapian halaman pengantar museum ===== */
+.intro-page{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
+.intro-page .eyebrow{letter-spacing:.18em;margin:12px 0 6px}
+.intro-page h1{max-width:520px;margin-left:auto!important;margin-right:auto!important;font-size:clamp(1.45rem,5vw,1.85rem);line-height:1.22;text-wrap:balance}
+.intro-page>p{max-width:460px;margin:0 auto 14px;line-height:1.65}
+.intro-page .stats3{gap:9px;margin:18px 0}
+.intro-page .stats3 .stat{min-width:0;padding:14px 9px;border-radius:18px}
+.intro-page .stats3 .stat b{font-size:clamp(1.45rem,6vw,1.8rem)}
+.intro-page .stats3 .stat em{font-size:.82rem}
+.intro-page .stats3 .stat span{font-size:.7rem;line-height:1.4}
+.intro-page .tabs{position:sticky;top:66px;z-index:8;gap:5px;padding:5px;background:rgba(28,36,85,.28);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.intro-page .tabs button{font-size:clamp(.7rem,3vw,.82rem);line-height:1.2;padding:10px 5px;white-space:normal}
+.intro-page .card{padding:18px;margin:12px 0 16px;border-radius:20px;overflow:visible}
+.intro-page .rib{margin:-18px -18px 16px;border-radius:20px 20px 0 0;line-height:1.35}
+.intro-page .pl{gap:0}
+.intro-page .pl>div{display:grid;grid-template-columns:42px minmax(0,1fr);column-gap:12px;row-gap:7px;padding:15px 0;line-height:1.6;font-size:.86rem}
+.intro-page .pl .e{grid-row:1 / span 2;width:40px;height:40px}
+.intro-page .pl b{font-size:.92rem;line-height:1.35;margin:1px 0 2px}
+.intro-page .museum-check{grid-column:2;display:flex;align-items:center;gap:9px;color:var(--teal);font-size:.78rem;font-weight:600;line-height:1.35;padding:5px 0 0;cursor:pointer}
+.intro-page .museum-check input{width:22px;height:22px;flex:none;accent-color:var(--ok)}
+.intro-page .museum-end{height:2px;width:100%;}
+.intro-page .start-mission[hidden]{display:none!important}
+.intro-page .start-mission{margin-top:16px;box-shadow:0 8px 22px rgba(28,36,85,.18)}
+.intro-page .intro-source{font-size:.72rem;line-height:1.55;max-width:460px;margin:12px auto 0}
+.intro-page .tl{margin-left:5px;padding-left:19px}
+.intro-page .tl .it{padding-left:7px;padding-bottom:20px}
+.intro-page .tl .it::before{left:-34px}
+.intro-page .tl p{font-size:.84rem;line-height:1.65}
+.intro-page .hd .db{line-height:1.65;overflow-wrap:anywhere}
+@media(max-width:430px){
+  html{font-size:16px}
+  body{min-height:100svh}
+  .wrap{padding-left:14px;padding-right:14px;padding-bottom:calc(90px + env(safe-area-inset-bottom))}
+  header.top{padding-top:calc(10px + env(safe-area-inset-top));padding-left:12px;padding-right:12px}
+  .pill-logo{gap:8px;padding:6px 12px 6px 8px}
+  .pill-logo img{width:34px;height:34px}
+  .pill-logo .top-t{padding-left:9px}
+  .pill-logo .top-t b{font-size:.72rem;white-space:normal;line-height:1.2}
+  .pill-logo .top-t span{font-size:.65rem;white-space:normal}
+  #sync{right:10px;bottom:calc(10px + env(safe-area-inset-bottom));max-width:calc(100vw - 20px)}
+  input[type=text],input[type=number],select,textarea{font-size:16px;}
+  textarea{min-height:120px}
+  .intro-page .tabs{top:calc(58px + env(safe-area-inset-top));}
+  .intro-page .card{padding:16px;margin:10px 0 14px}
+  .intro-page .rib{margin:-16px -16px 14px;padding:11px 16px}
+  .intro-page .pl>div{grid-template-columns:36px minmax(0,1fr);column-gap:10px;padding:13px 0;font-size:.84rem}
+  .intro-page .pl .e{width:36px;height:36px;font-size:1.1rem}
+  .intro-page .museum-check{font-size:.76rem}
+  .intro-page .stats3{gap:7px}
+  .intro-page .stats3 .stat{padding:12px 5px}
+  .intro-page .stats3 .stat span{font-size:.66rem}
+  .intro-page .tl .tm{font-size:.65rem;white-space:normal}
+  .intro-page .hd summary{gap:9px}
+  .intro-page .hd .db{padding-left:42px;font-size:.82rem}
+  .btn{min-height:54px;padding:14px 16px}
+}
+@supports(padding:max(0px)){
+  body{padding-bottom:env(safe-area-inset-bottom)}
+}
+
+
+.site-credit{max-width:560px;margin:0 auto;padding:0 18px calc(22px + env(safe-area-inset-bottom));text-align:center;color:rgba(255,255,255,.62);font-size:.68rem;line-height:1.7;letter-spacing:.01em}
+.site-credit span{color:rgba(255,255,255,.78);font-weight:600}
+.site-sources{margin-top:2px}
+.site-credit a{color:rgba(255,255,255,.72);text-decoration:underline;text-decoration-color:rgba(255,255,255,.3);text-underline-offset:2px}
+.site-credit a:focus-visible{outline:2px solid #fff;outline-offset:2px;border-radius:3px}
 </style>
 </head>
 <body>
@@ -291,6 +358,14 @@ body.eshake{animation:bshake .5s}
   </div>
 </header>
 <main class="wrap" id="app"></main>
+<footer class="site-credit">
+  <div><span>Agil Arza</span></div>
+  <div class="site-sources">Sumber bacaan: 
+    <a href="https://en.wikipedia.org/wiki/30_September_Movement" target="_blank" rel="noopener noreferrer">Gerakan 30 September</a> ·
+    <a href="https://en.wikipedia.org/wiki/Lubang_Buaya" target="_blank" rel="noopener noreferrer">Lubang Buaya</a> ·
+    <a href="https://en.wikipedia.org/wiki/Pancasila_(politics)" target="_blank" rel="noopener noreferrer">Pancasila</a>
+  </div>
+</footer>
 
 <script>
 /* ===== PENGATURAN ===== */
@@ -388,7 +463,7 @@ const SMA_M = [
    {t:'photo', k:'b'+i, label:'Foto objek '+i, capture:'environment', req:true},
    {t:'select', k:'b'+i+'t', label:'Jenis objek', opts:['Papan narasi','Diorama','Benda / dokumen asli','Foto / arsip','Video / layar'], req:true},
    {t:'select', k:'b'+i+'s', label:'Menurutmu ini sumber…', opts:['Primer','Sekunder','Tidak yakin'], req:true},
-   {t:'text', k:'b'+i+'c', label:'Apa isinya? (satu kalimat)', ph:'Ringkas isinya', req:true, minWords:3}])]},
+   {t:'text', k:'b'+i+'c', label:'Apa isinya? (satu kalimat)', ph:'Ringkas isinya', req:true, minWords:2}])]},
  {id:'sma2', ic:'🕵️', title:'Audit Museum', sub:'8 pertanyaan', blocks:[
   {t:'p', html:'Tugas analis: bukan menilai benar atau salah, tetapi <b>mencatat apa yang ada dan tidak ada</b>. Jawab dari yang kamu lihat langsung. Tambahkan catatan singkat bila perlu.'},
   {t:'audit', k:'audit', opts:['Ada','Tidak ada','Tidak yakin'], note:true, rows:AUD},
@@ -400,19 +475,19 @@ const SMA_M = [
     {q:'Pengakuan Kol. Latief bahwa ia memberi tahu Soeharto sebelum gerakan sebaiknya diperlakukan sebagai…', o:['Fakta yang sudah pasti','Klaim satu pelaku yang perlu diuji dengan sumber lain','Hoaks yang pasti salah'], a:1, why:'Itu klaim satu pelaku yang perlu diuji, belum fakta terbukti.'},
     {q:'Dokumen Gilchrist dinilai hampir pasti palsu. Siapa pemalsunya?', o:['Sudah dipastikan KGB','Masih diperdebatkan: ada klaim satu orang dan dugaan lain, belum ada bukti independen','Sudah dipastikan Angkatan Darat'], a:1, why:'Klaim intelijen Cekoslowakia berasal dari satu orang dan belum ada dokumen independen yang mengonfirmasi.'},
     {q:'Papan narasi menyebut sebuah klaim tanpa nama penulis atau tahun. Langkah detektif yang tepat?', o:['Mencarinya di sumber lain dan membandingkan','Menerimanya karena museum lembaga resmi','Menolaknya karena museum pasti berbohong'], a:0, why:'Sumber resmi pun bisa memihak atau keliru. Bandingkan minimal dua sumber.'}]},
-  {t:'area', k:'banding', label:'Bandingkan narasi museum dengan infografis Detektif Sejarah', hint:'Sekitar 100 kata (minimal 40). Tulis satu persamaan, satu perbedaan, dan satu hal yang tidak disebut kedua sumber.', ph:'Tulis perbandinganmu', req:true, minWords:40}]},
+  {t:'area', k:'banding', label:'Bandingkan narasi museum dengan infografis Detektif Sejarah', hint:'Sekitar 70 kata (minimal 25). Tulis satu persamaan, satu perbedaan, dan satu hal yang tidak disebut kedua sumber.', ph:'Tulis perbandinganmu', req:true, minWords:25}]},
  {id:'sma4', ic:'🎙️', title:'Video: Liputan Berimbang', sub:'Video ke grup', blocks:[
   {t:'p', html:'Berperanlah sebagai jurnalis. Rekam <b>60–90 detik</b>. Sikap berimbang bukan berarti netral terhadap kekerasan: hormati korban dari semua pihak.'},
   {t:'video', k:'video', points:['Buka: nama, kelas, dan “Saya melaporkan dari Museum Pancasila Sakti”.','Sampaikan 2 temuan: satu yang museum tampilkan, satu yang tidak kamu temukan.','Sebutkan satu sumber pembanding (mis. infografis Detektif Sejarah).','Tutup dengan sikap hormat kepada korban.']}]},
  {id:'sma5', ic:'🧠', title:'Argumen Dalang G30S', sub:'Tulisan', blocks:[
   {t:'p', html:'Tidak ada jawaban “benar”. Yang dinilai adalah <b>ketelitianmu</b> membaca bukti. Pilih satu pendapat, lalu uji.'},
   {t:'radio', k:'pilih', label:'Pilih satu pendapat', opts:['Versi Orde Baru: PKI sebagai organisasi merencanakan perebutan kekuasaan','Cornell Paper (Anderson dan McVey, 1971): gerakan lahir dari konflik di dalam Angkatan Darat','John Roosa (2006): Aidit, Sjam, Biro Khusus, dan sejumlah perwira merancang gerakan; Soeharto memanfaatkannya','Pengakuan Kol. Latief: ia sudah memberi tahu Soeharto sebelum gerakan'], req:true},
-  {t:'area', k:'kuat', label:'Argumen terkuat pendapat ini', ph:'Apa yang membuatnya masuk akal?', req:true, minWords:15},
-  {t:'area', k:'lemah', label:'Kelemahan atau bukti yang belum ada', ph:'Apa yang masih perlu dibuktikan?', req:true, minWords:15}]},
+  {t:'area', k:'kuat', label:'Argumen terkuat pendapat ini', ph:'Apa yang membuatnya masuk akal?', req:true, minWords:8},
+  {t:'area', k:'lemah', label:'Kelemahan atau bukti yang belum ada', ph:'Apa yang masih perlu dibuktikan?', req:true, minWords:8}]},
  {id:'sma6', ic:'🌱', title:'Refleksi Pancasila', sub:'Tulisan', blocks:[
   {t:'radio', k:'sila', label:'Sila mana yang paling relevan setelah kunjunganmu?', opts:['Sila 2 — Kemanusiaan yang Adil dan Beradab','Sila 3 — Persatuan Indonesia'], req:true},
-  {t:'area', k:'refleksi', label:'Bagaimana sila itu bisa kamu praktikkan?', hint:'3–4 kalimat. Hubungkan dengan apa yang kamu lihat dan pelajari hari ini.', ph:'Tulis refleksimu', req:true, minWords:25},
-  {t:'text', k:'aksi', label:'Satu tindakan nyata yang akan kamu lakukan minggu ini', ph:'Contoh: Mengecek sumber sebelum membagikan informasi', req:true, minWords:4}]}
+  {t:'area', k:'refleksi', label:'Bagaimana sila itu bisa kamu praktikkan?', hint:'3–4 kalimat. Hubungkan dengan apa yang kamu lihat dan pelajari hari ini.', ph:'Tulis refleksimu', req:true, minWords:15},
+  {t:'text', k:'aksi', label:'Satu tindakan nyata yang akan kamu lakukan minggu ini', ph:'Contoh: Mengecek sumber sebelum membagikan informasi', req:true, minWords:3}]}
 ];
 
 /* ===== MISI TAMBAHAN: Foto Area Museum (semua jenjang) ===== */
@@ -438,7 +513,7 @@ function areaMission(id,intro,qLabel,minWords){
 }
 SD_M.push(areaMission('sd7','Kamu jadi pemotret area museum! Cari tempat-tempat di bawah ini, lalu foto ya.','Area mana yang paling berkesan buatmu? Kenapa?',5));
 SMP_M.push(areaMission('smp7','Detektif perlu bukti lapangan. Foto tiap area yang kamu datangi sebagai catatan kunjunganmu.','Area mana yang paling berkesan, dan apa yang kamu pelajari di sana?',8));
-SMA_M.push(areaMission('sma7','Dokumentasikan area museum sebagai bukti lapangan. Usahakan fotomu memuat papan nama atau keterangan di area itu.','Area mana yang paling banyak memberi informasi menurutmu, dan hal apa yang belum dijelaskan di sana?',15));
+SMA_M.push(areaMission('sma7','Dokumentasikan area museum sebagai bukti lapangan. Usahakan fotomu memuat papan nama atau keterangan di area itu.','Area mana yang paling banyak memberi informasi menurutmu, dan hal apa yang belum dijelaskan di sana?',8));
 
 const JENJANG = {
  SD:{nama:'SD', judul:'Penjaga Nilai Pahlawan', sub:'Kelas 1–6', kelas:[1,2,3,4,5,6], warna:'#1F7F7A', em:'🛡️', m:SD_M, intro:'Kamu akan menghormati para pahlawan dan mencari nilai Pancasila di sekitarmu.'},
@@ -775,7 +850,7 @@ setInterval(()=>{ if(S&&(S.dirty||pendingPhotos().length)) pump(); },30000);
 let onSyncChange=null;
 
 /* ===== LAYAR ===== */
-function go(fn){ eggW=false; eggReset(); window.scrollTo(0,0); $app.replaceChildren(); fn(); badge(); }
+function go(fn){ eggW=false; eggReset(); window.scrollTo(0,0); $app.classList.remove('intro-page'); $app.replaceChildren(); fn(); badge(); }
 
 function screenWelcome(){
   eggW=true; eggJ=null; let jen=null;
@@ -859,10 +934,19 @@ const TL=[
 
 function screenIntro(fromList){
   const adv = S.jenjang!=='SD';
+  $app.classList.add('intro-page');
   let tab='kejadian';
+  const museumChecked=new Set();
+  let museumAtBottom=false;
+  let museumObserver=null;
+  let startBtn=null;
+  const syncStart=()=>{ if(startBtn) startBtn.hidden=!(tab==='museum' && museumAtBottom && museumChecked.size===8); };
   const body=h('div');
   const tabs=h('div',{class:'tabs',role:'group','aria-label':'Pilih bagian'});
-  const place=(e,t,d)=>h('div',null,h('div',{class:'e'},e),h('div',null,h('b',null,t),d));
+  const place=(id,e,t,d)=>{
+    const check=h('input',{type:'checkbox',checked:museumChecked.has(id),onchange:ev=>{if(ev.target.checked)museumChecked.add(id);else museumChecked.delete(id);syncStart();}});
+    return h('div',null,h('div',{class:'e'},e),h('div',null,h('b',null,t),d),h('label',{class:'museum-check'},check,h('span',null,'Sudah membaca bagian ini')));
+  };
 
   const vKejadian=()=>{
     const items=TL.filter(x=>adv||!x.adv);
@@ -900,19 +984,33 @@ function screenIntro(fromList){
       h('p',{style:'margin:0 0 8px'},'Monumen di Lubang Buaya, Cipayung, Jakarta Timur, ini dibangun atas gagasan Presiden Soeharto. Dulu tempatnya kebun karet yang tidak terpakai. Di sebelahnya ada Pangkalan Udara Halim, dan di sebelah barat ada Taman Mini Indonesia Indah.')),
     h('div',{class:'card'},h('div',{class:'rib amber'},'Isi kawasan museum'),
       h('div',{class:'pl'},
-        place('🏛️','Museum Pengkhianatan PKI','Foto dan diorama tentang peristiwa PKI di berbagai daerah, sampai G30S 1965.'),
-        place('🕳️','Sumur Tua','Dalamnya 12 meter, diameter 75 cm. Tempat jenazah tujuh pahlawan ditemukan.'),
-        place('🏚️','Rumah Penyiksaan','Bekas sekolah rakyat. Di dalamnya ada diorama.'),
-        place('📻','Pos Komando dan Dapur Umum','Dua rumah warga. Ada benda asli: petromaks, mesin jahit, lemari kaca.'),
-        place('🚗','Mobil-mobil tua','Kendaraan peninggalan para pahlawan.'),
-        place('🖼️','Museum Paseban','Diresmikan 1 Oktober 1981. Dioramanya bercerita dari persiapan (September 1965) sampai pengangkatan jenazah (4 Oktober 1965).'),
-        place('👕','Ruang Relik','Pakaian korban, hasil visum dokter, dan aqualung (alat bantu napas) yang dipakai mengangkat jenazah.'),
-        place('🎬','Teater dan Ruang Foto','Film dokumenter 30 menit, serta foto pengangkatan jenazah dan pemakaman di TMP Kalibata.')))
+        place('pkhi','🏛️','Museum Pengkhianatan PKI','Foto dan diorama tentang peristiwa PKI di berbagai daerah, sampai G30S 1965.'),
+        place('sumur','🕳️','Sumur Tua','Dalamnya 12 meter, diameter 75 cm. Tempat jenazah tujuh pahlawan ditemukan.'),
+        place('rumah','🏚️','Rumah Penyiksaan','Bekas sekolah rakyat. Di dalamnya ada diorama.'),
+        place('pos','📻','Pos Komando dan Dapur Umum','Dua rumah warga. Ada benda asli: petromaks, mesin jahit, lemari kaca.'),
+        place('mobil','🚗','Mobil-mobil tua','Kendaraan peninggalan para pahlawan.'),
+        place('paseban','🖼️','Museum Paseban','Diresmikan 1 Oktober 1981. Dioramanya bercerita dari persiapan (September 1965) sampai pengangkatan jenazah (4 Oktober 1965).'),
+        place('relik','👕','Ruang Relik','Pakaian korban, hasil visum dokter, dan aqualung (alat bantu napas) yang dipakai mengangkat jenazah.'),
+        place('teater','🎬','Teater dan Ruang Foto','Film dokumenter 30 menit, serta foto pengangkatan jenazah dan pemakaman di TMP Kalibata.'))),
+    h('div',{class:'museum-end','aria-hidden':'true'})
   ];
   const draw=()=>{
+    if(museumObserver){museumObserver.disconnect();museumObserver=null;}
+    if(tab!=='museum') museumAtBottom=false;
     tabs.replaceChildren(...[['kejadian','🕰️ Kejadian'],['pahlawan','🎖️ Pahlawan'],['museum','🏛️ Isi museum']].map(([k,l])=>
       h('button',{type:'button','aria-pressed':String(tab===k),onclick:()=>{tab=k;draw();}},l)));
     body.replaceChildren(...(tab==='kejadian'?vKejadian():tab==='pahlawan'?vPahlawan():vMuseum()));
+    if(tab==='museum'){
+      const end=body.querySelector('.museum-end');
+      if(end && 'IntersectionObserver' in window){
+        museumObserver=new IntersectionObserver(entries=>{museumAtBottom=entries.some(x=>x.isIntersecting);syncStart();},{threshold:0.95});
+        museumObserver.observe(end);
+      }else if(end){
+        const checkBottom=()=>{const r=end.getBoundingClientRect();museumAtBottom=r.top<=window.innerHeight;syncStart();};
+        window.addEventListener('scroll',checkBottom,{passive:true});checkBottom();
+      }
+    }
+    syncStart();
   };
   draw();
   $app.append(
@@ -925,10 +1023,10 @@ function screenIntro(fromList){
       h('div',{class:'stat b'},h('b',null,'12 m'),h('em',null,'sumur tua'),h('span',null,'dalam sumur, diameter 75 cm')),
       h('div',{class:'stat a'},h('b',null,'7'),h('em',null,'pahlawan'),h('span',null,'jenazahnya ditemukan di sumur'))),
     tabs, body,
-    adv?null:h('div',{class:'card respect'},h('div',{class:'rib red'},'Ingat'),
-      h('p',{style:'margin:0'},'Berjalanlah dengan tertib dan hormat. Ini tempat mengenang, jadi ',h('b',null,'jangan bercanda atau berlari-lari'),'.')),
-    h('button',{class:'btn',style:'background:#fff;color:var(--red)',onclick:()=>go(screenList)},'Aku siap, mulai misi →'),
-    h('p',{class:'mute',style:'margin-top:14px;text-align:center;color:rgba(255,255,255,.8);font-size:.72rem'},'Sumber ringkasan: Wikipedia (Monumen Pancasila Sakti; Gerakan 30 September) dan media nasional.'));
+    ...(adv?[]:[h('div',{class:'card respect'},h('div',{class:'rib red'},'Ingat'),
+      h('p',{style:'margin:0'},'Berjalanlah dengan tertib dan hormat. Ini tempat mengenang, jadi ',h('b',null,'jangan bercanda atau berlari-lari'),'.'))]),
+    (startBtn=h('button',{class:'btn start-mission',hidden:true,style:'background:#fff;color:var(--red)',onclick:()=>go(screenList)},'Aku siap, mulai misi →')),
+    h('p',{class:'mute intro-source',style:'text-align:center;color:rgba(255,255,255,.8)'},'Sumber ringkasan: Wikipedia (Monumen Pancasila Sakti; Gerakan 30 September) dan media nasional.'));
 }
 
 function screenList(){
