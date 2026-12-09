@@ -243,13 +243,11 @@ body.eshake{animation:bshake .5s}
 .rz-key{margin:12px auto 0;max-width:300px;font:600 .72rem/1.6 ui-monospace,Menlo,Consolas,monospace;color:#3d1006;letter-spacing:.03em}
 
 /* ===== Layar info museum ===== */
-.pl{display:grid;gap:0;margin:4px 0 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
-.pl-head,.pl-row{display:grid;grid-template-columns:46px minmax(150px,.82fr) minmax(0,1.5fr);column-gap:12px;align-items:center}
-.pl-head{padding:10px 12px;background:#F5F6FA;color:var(--navy);font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
-.pl-row{padding:12px;border-top:1px solid var(--line);font-size:.86rem;line-height:1.55}
-.pl .e{width:38px;height:38px;border-radius:11px;background:#FDE9DD;display:grid;place-items:center;font-size:1.2rem;flex:none}
-.pl-name{font-weight:750;color:var(--navy);font-size:.9rem;line-height:1.4}
-.pl-desc{min-width:0;color:var(--ink);overflow-wrap:anywhere}
+.pl{display:grid;gap:10px;margin:4px 0 0}
+.pl div{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);font-size:.88rem;line-height:1.45}
+.pl div:first-child{border-top:0;padding-top:0}
+.pl .e{width:40px;height:40px;border-radius:12px;background:#FDE9DD;display:grid;place-items:center;font-size:1.25rem;flex:none}
+.pl b{display:block;color:var(--navy);font-size:.92rem}
 .stats3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
 .stats3 .stat{padding:14px 6px}.stats3 .stat b{font-size:1.7rem}.stats3 .stat span{font-size:.7rem}
 .hlist{margin:6px 0 0;padding-left:20px;font-size:.9rem}.hlist li{margin:2px 0}
@@ -304,20 +302,6 @@ body.eshake{animation:bshake .5s}
 .task-step .step-body li{margin:5px 0}
 .task-step .step-body p{margin:5px 0}
 
-/* Panduan tugas floating khusus halaman setelah halaman awal */
-.task-guide-float{
-  position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));
-  z-index:1200;width:min(360px,calc(100vw - 32px));margin:0;
-  border:1px solid rgba(17,36,65,.16);box-shadow:0 8px 28px rgba(10,25,45,.22);
-}
-.task-guide-float>summary{min-height:58px;padding:9px 14px;background:#fff}
-.task-guide-float .guide-content{max-height:min(62vh,560px);overflow-y:auto;overscroll-behavior:contain}
-.task-guide-float[open]>summary{border-bottom:1px solid var(--line)}
-@media(max-width:480px){
-  .task-guide-float{right:12px;bottom:calc(12px + env(safe-area-inset-bottom));width:min(360px,calc(100vw - 24px))}
-  .task-guide-float .guide-content{max-height:58vh}
-}
-
 /* ===== Perapian halaman pengantar museum ===== */
 .intro-page{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
 .intro-page .eyebrow{letter-spacing:.18em;margin:12px 0 6px}
@@ -333,11 +317,9 @@ body.eshake{animation:bshake .5s}
 .intro-page .card{padding:18px;margin:12px 0 16px;border-radius:20px;overflow:visible}
 .intro-page .rib{margin:-18px -18px 16px;border-radius:20px 20px 0 0;line-height:1.35}
 .intro-page .pl{gap:0}
-.intro-page .pl-head,.intro-page .pl-row{grid-template-columns:46px minmax(145px,.82fr) minmax(0,1.5fr);column-gap:12px}
-.intro-page .pl-row{padding:13px 12px;line-height:1.6;font-size:.86rem}
-.intro-page .pl .e{width:38px;height:38px}
-.intro-page .pl-name{font-size:.9rem;line-height:1.4;margin:0}
-.intro-page .pl-head{font-size:.7rem}
+.intro-page .pl>div{display:grid;grid-template-columns:42px minmax(0,1fr);column-gap:12px;row-gap:7px;padding:15px 0;line-height:1.6;font-size:.86rem}
+.intro-page .pl .e{grid-row:1 / span 2;width:40px;height:40px}
+.intro-page .pl b{font-size:.92rem;line-height:1.35;margin:1px 0 2px}
 .intro-page .museum-end{height:2px;width:100%;}
 .intro-page .start-mission[hidden]{display:none!important}
 .intro-page .start-mission{margin-top:16px;box-shadow:0 8px 22px rgba(28,36,85,.18)}
@@ -363,12 +345,8 @@ body.eshake{animation:bshake .5s}
   .intro-page .tabs{top:calc(70px + env(safe-area-inset-top));}
   .intro-page .card{padding:16px;margin:10px 0 14px}
   .intro-page .rib{margin:-16px -16px 14px;padding:11px 16px}
-  .intro-page .pl-head{display:none}
-  .intro-page .pl-row{grid-template-columns:36px minmax(0,1fr);column-gap:10px;row-gap:4px;padding:12px 10px;font-size:.84rem;align-items:start}
-  .intro-page .pl .e{grid-row:1 / span 2;width:34px;height:34px;font-size:1.05rem}
-  .intro-page .pl-name,.intro-page .pl-desc{grid-column:2}
-  .intro-page .pl-name{font-size:.88rem}
-  .intro-page .pl-desc{font-size:.82rem;line-height:1.5}
+  .intro-page .pl>div{grid-template-columns:36px minmax(0,1fr);column-gap:10px;padding:13px 0;font-size:.84rem}
+  .intro-page .pl .e{width:36px;height:36px;font-size:1.1rem}
   .intro-page .stats3{gap:7px}
   .intro-page .stats3 .stat{padding:12px 5px}
   .intro-page .stats3 .stat span{font-size:.66rem}
@@ -1007,40 +985,6 @@ const TL=[
  {w:'11 Januari 2023',t:'Pengakuan negara',x:'Presiden Jokowi mengakui 12 pelanggaran HAM berat. Peristiwa 1965–1966 ada di urutan pertama.',adv:true,af:true}
 ];
 
-/* Panduan tugas mengambang untuk halaman setelah halaman awal */
-function floatingTaskGuide(){
-  const jen=S && S.jenjang;
-  const level=jen && JENJANG[jen];
-  if(!level) return h('span');
-  const plain=s=>{const d=document.createElement('div');d.innerHTML=s||'';return (d.textContent||'').trim();};
-  const taskLines=m=>{
-    const out=[];
-    for(const b of (m.blocks||[])){
-      if(b.t==='p' && plain(b.html)) out.push(plain(b.html));
-      else if(b.t==='video'){
-        out.push('Rekam video sesuai durasi/perintah, lalu ikuti urutan berikut:');
-        (b.points||[]).forEach(x=>out.push(x));
-      }else if(b.t==='audit'){
-        out.push('Periksa setiap poin berikut dan pilih jawaban yang sesuai dengan pengamatanmu:');
-        (b.rows||[]).forEach(x=>out.push(x));
-      }else if(b.t==='photo') out.push((b.req===false?'Jika memungkinkan, ':'')+(b.label||'Ambil foto sesuai instruksi.'));
-      else if(b.t==='area') out.push((b.label||'Isi pertanyaan')+(b.minWords?' (minimal '+b.minWords+' kata).':'.'));
-      else if(b.t==='text'||b.t==='num'||b.t==='select'||b.t==='radio') out.push((b.label||'Isi jawaban')+'.');
-      else if(b.t==='quiz') out.push('Kerjakan '+(b.qs||[]).length+' pertanyaan kuis dan baca alasan pada setiap jawaban.');
-      else if(b.t==='classify') out.push('Kelompokkan setiap pernyataan ke kategori yang paling tepat berdasarkan bukti.');
-      else if(b.t==='match') out.push('Jodohkan setiap pernyataan di kiri dengan contoh yang sesuai di kanan.');
-      else if(b.t==='h' && plain(b.html)) out.push(plain(b.html));
-    }
-    return out;
-  };
-  const cards=level.m.map((m,i)=>h('details',{class:'task-step'},
-    h('summary',null,h('span',{class:'step-no'},String(i+1)),h('div',null,h('b',null,m.ic+' '+m.title),h('small',null,m.sub))),
-    h('div',{class:'step-body'},h('ol',null,taskLines(m).map(line=>h('li',null,line))))));
-  return h('details',{class:'task-guide task-guide-float'},
-    h('summary',null,h('span',{class:'guide-icon'},'📋'),h('span',null,'Panduan tugas '+jen)),
-    h('div',{class:'guide-content'},h('p',{class:'guide-note'},'Buka kartu untuk melihat kembali langkah dan perintah tugas sesuai jenjangmu.'),cards));
-}
-
 function screenIntro(fromList){
   const adv = S.jenjang!=='SD';
   $app.classList.add('intro-page');
@@ -1051,7 +995,7 @@ function screenIntro(fromList){
   const syncStart=()=>{ if(startBtn) startBtn.hidden=!(tab==='museum' && museumAtBottom); };
   const body=h('div');
   const tabs=h('div',{class:'tabs',role:'group','aria-label':'Pilih bagian'});
-  const place=(id,e,t,d)=>h('div',{class:'pl-row'},h('div',{class:'e','aria-hidden':'true'},e),h('div',{class:'pl-name'},t),h('div',{class:'pl-desc'},d));
+  const place=(id,e,t,d)=>h('div',null,h('div',{class:'e'},e),h('div',null,h('b',null,t),d));
 
   const vKejadian=()=>{
     const items=TL.filter(x=>adv||!x.adv);
@@ -1089,7 +1033,6 @@ function screenIntro(fromList){
       h('p',{style:'margin:0 0 8px'},'Monumen di Lubang Buaya, Cipayung, Jakarta Timur, ini dibangun atas gagasan Presiden Soeharto. Dulu tempatnya kebun karet yang tidak terpakai. Di sebelahnya ada Pangkalan Udara Halim, dan di sebelah barat ada Taman Mini Indonesia Indah.')),
     h('div',{class:'card'},h('div',{class:'rib amber'},'Isi kawasan museum'),
       h('div',{class:'pl'},
-        h('div',{class:'pl-head','aria-hidden':'true'},h('span',null,''),h('span',null,'Area museum'),h('span',null,'Keterangan')),
         place('pkhi','🏛️','Museum Pengkhianatan PKI','Foto dan diorama tentang peristiwa PKI di berbagai daerah, sampai G30S 1965.'),
         place('sumur','🕳️','Sumur Tua','Dalamnya 12 meter, diameter 75 cm. Tempat jenazah tujuh pahlawan ditemukan.'),
         place('rumah','🏚️','Rumah Penyiksaan','Bekas sekolah rakyat. Di dalamnya ada diorama.'),
@@ -1132,8 +1075,7 @@ function screenIntro(fromList){
     ...(adv?[]:[h('div',{class:'card respect'},h('div',{class:'rib red'},'Ingat'),
       h('p',{style:'margin:0'},'Berjalanlah dengan tertib dan hormat. Ini tempat mengenang, jadi ',h('b',null,'jangan bercanda atau berlari-lari'),'.'))]),
     (startBtn=h('button',{class:'btn start-mission',hidden:true,style:'background:#fff;color:var(--red)',onclick:()=>go(screenList)},'Aku siap, mulai misi →')),
-    h('p',{class:'mute intro-source',style:'text-align:center;color:rgba(255,255,255,.8)'},'Sumber ringkasan: Wikipedia (Monumen Pancasila Sakti; Gerakan 30 September) dan media nasional.'),
-    floatingTaskGuide());
+    h('p',{class:'mute intro-source',style:'text-align:center;color:rgba(255,255,255,.8)'},'Sumber ringkasan: Wikipedia (Monumen Pancasila Sakti; Gerakan 30 September) dan media nasional.'));
 }
 
 function screenList(){
@@ -1149,8 +1091,7 @@ function screenList(){
     list,
     h('button',{class:'btn sec',style:'margin-bottom:10px',onclick:()=>go(()=>screenIntro(true))},'ℹ️ Baca info museum lagi'),
     h('button',{class:T.done===T.total?'btn':'btn sec',onclick:()=>go(screenFinish)},T.done===T.total?'🎉 Lihat hasilku':'Lihat ringkasanku'),
-    h('button',{class:'btn ghost',style:'margin-top:8px',onclick:()=>{ if(confirm('Ganti nama? Jawaban di HP ini akan dihapus, tapi yang sudah terkirim ke guru tetap aman.')){ S=null; try{localStorage.removeItem(KEY);}catch(e){} go(screenWelcome);} }},'Bukan aku? Ganti nama'),
-    floatingTaskGuide());
+    h('button',{class:'btn ghost',style:'margin-top:8px',onclick:()=>{ if(confirm('Ganti nama? Jawaban di HP ini akan dihapus, tapi yang sudah terkirim ke guru tetap aman.')){ S=null; try{localStorage.removeItem(KEY);}catch(e){} go(screenWelcome);} }},'Bukan aku? Ganti nama'));
 }
 
 function screenMission(i){
@@ -1167,8 +1108,7 @@ function screenMission(i){
         const T=totals();
         toast(T.done===T.total?'Semua misi selesai! 🎉':'Misi selesai ✅');
         go(T.done===T.total?screenFinish:screenList);
-      }},isDone(m)?'Simpan perubahan':'Selesai ✓')),
-    floatingTaskGuide());
+      }},isDone(m)?'Simpan perubahan':'Selesai ✓')));
 }
 
 function screenFinish(){
